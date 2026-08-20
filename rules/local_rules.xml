@@ -1,0 +1,13 @@
+<group name="sshd,authentication_failed,custom">
+  <!-- Alerte critique si Brute Force détecté -->
+  <rule id="100001" level="12">
+    <if_matched_sid>5710, 5712, 5760</if_matched_sid>
+    <same_source_ip />
+    <frequency>8</frequency>
+    <timeframe>120</timeframe>
+    <description>ALERTE CRITIQUE : Attaque Brute Force SSH détectée depuis la Kali !</description>
+    <mitre>
+      <id>T1110.001</id>
+    </mitre>
+  </rule>
+</group>
